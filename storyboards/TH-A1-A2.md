@@ -35,3 +35,92 @@ Target length: tighten to about 30 s with jump cuts (remove breaths and pauses, 
 - Labels from 0 s, readable through at least 5 s: "Alinea Employee" and "AI Generated Content".
 - End card: "Talking head (AI Quinn or Greg; Claude portfolio shown; $100)" variant from `disclosures/END-CARDS.md`, verbatim, at least 1 s.
 - Run the QA list in CLAUDE.md, then Side-Kick on script and end card. Upload the four finals to Focal (library=false) and report links.
+
+## Storyboard (posted 2026-12-17; built without waiting for approval, as asked)
+
+Layout (all four): presenter full frame, 720p upscaled to 1080x1920; jump cuts on every pause > 0.22 s, alternate normal / 1.15x framing; nothing outside the platform safe area (288-1248 px down, 120-888 px across) except the end-card legal line and the product screen card's right edge (brief asks for 90% width; TikTok's icon rail overlaps it).
+Labels "Alinea Employee" + "AI Generated Content" from 0 s to the end card. Progress 1/3 (stat) -> 2/3 (gap) -> 3/3 (plan). Captions: TikTok Sans 54 px, white with black stroke, current word on #8C60D2, 1040-1248 px. Stat line: presenter drops (Quinn 300 px, Greg 480 px; top filled with a darkened blur of the room) so the big stat sits behind the head and the head clips only the bottom of it. End card: talking-head variant, verbatim, from the CTA line to the end (>= 2.5 s). No music (none available); clip audio loudness-normalised to -16 LUFS.
+
+### TH-A1-A (29.9 s speech + end card)
+| Time | Words (caption) | On screen |
+|---|---|---|
+| 0.0-5.6 | Nearly 4 in 10 Americans who don't own stock say they don't understand the stock market. | low framing |
+| 5.6-7.3 | So you open another tab. | normal framing |
+| 7.3-8.1 | And another. | punch framing |
+| 8.1-10.9 | The #1 reason people don't invest? | normal framing |
+| 10.9-12.7 | 44% say it's money. | punch framing |
+| 12.7-15.9 | So that's two walls: money, and understanding. | normal framing |
+| 15.9-17.5 | Here's the part the number leaves out: | punch framing |
+| 17.5-19.7 | more jargon doesn't fix it. Knowing why does. | normal framing |
+| 19.7-22.7 | With Alinea, you pick a portfolio. | punch framing |
+| 22.7-24.7 | Each month, AI updates it and tells you what changed and why. | normal framing |
+| 24.7-26.0 | Nearly 4 in 10 say they don't get it. | punch framing |
+| 26.0-28.0 | Start where every change comes with a why. | normal framing |
+| 28.0-29.9 | Start with $100. | punch framing |
+
+### TH-A1-B (32.3 s speech + end card)
+| Time | Words (caption) | On screen |
+|---|---|---|
+| 0.0-1.7 | It's 11:40 PM. | normal framing |
+| 1.7-3.4 | Third thread on index funds. | punch framing |
+| 3.4-5.3 | Still no idea what to buy. | normal framing |
+| 5.3-6.2 | You're not alone. | punch framing |
+| 6.2-9.5 | Nearly 4 in 10 who don't own stock say the same. | low framing |
+| 9.5-12.3 | The #1 reason people don't invest? | normal framing |
+| 12.3-14.1 | 44% say it's money. | punch framing |
+| 14.1-17.3 | So that's two walls: money, and understanding. | normal framing |
+| 17.3-18.9 | Here's the part the number leaves out: | punch framing |
+| 18.9-21.1 | more jargon doesn't fix it. Knowing why does. | normal framing |
+| 21.1-24.1 | With Alinea, you pick a portfolio. | punch framing |
+| 24.1-26.1 | Each month, AI updates it and tells you what changed and why. | normal framing |
+| 26.1-27.8 | 11:41 PM. | punch framing |
+| 27.8-29.0 | One portfolio. | normal framing |
+| 29.0-30.6 | Every change explained. | punch framing |
+| 30.6-32.3 | Start with $100. | normal framing |
+
+### TH-A2-A (32.2 s speech + end card)
+| Time | Words (caption) | On screen |
+|---|---|---|
+| 0.0-4.7 | Nearly 1 in 4 Americans didn't start investing until after 40. | low framing |
+| 4.7-6.8 | So if you're just starting now, | normal framing |
+| 6.8-7.8 | you're not the exception. | punch framing |
+| 7.8-8.7 | But here's the gap: | normal framing |
+| 8.7-13.9 | 51% who started at 18 or younger feel confident in their investing skills. | punch framing |
+| 13.9-16.8 | Only 31% who started at 40 or later do. | normal framing |
+| 16.8-18.5 | Look closer at the 31%. | punch framing |
+| 18.5-19.7 | You can't get the years back. | normal framing |
+| 19.7-21.6 | You can start with the Claude portfolio. | punch framing |
+| 21.6-23.7 | With Alinea, you pick a portfolio. | normal framing |
+| 23.7-27.3 | Each month, AI updates it and tells you what changed and why. | punch framing |
+| 27.3-29.2 | Nearly 1 in 4 started after 40. | normal framing |
+| 29.2-30.6 | Today can be your start. | punch framing |
+| 30.6-32.2 | Start with $100. | normal framing |
+
+### TH-A2-B (32.4 s speech + end card)
+| Time | Words (caption) | On screen |
+|---|---|---|
+| 0.0-1.3 | You're 46. | normal framing |
+| 1.3-3.4 | You just opened your first investing account. | punch framing |
+| 3.4-3.9 | Now what? | normal framing |
+| 3.9-4.8 | You're not late. | punch framing |
+| 4.8-8.8 | Nearly 1 in 4 Americans didn't start investing until after 40. | low framing |
+| 8.8-9.6 | But here's the gap: | normal framing |
+| 9.6-14.8 | 51% who started at 18 or younger feel confident in their investing skills. | punch framing |
+| 14.8-17.7 | Only 31% who started at 40 or later do. | normal framing |
+| 17.7-19.4 | Look closer at the 31%. | punch framing |
+| 19.4-20.6 | You can't get the years back. | normal framing |
+| 20.6-22.6 | You can start with the Claude portfolio. | punch framing |
+| 22.6-24.6 | With Alinea, you pick a portfolio. | normal framing |
+| 24.6-28.2 | Each month, AI updates it and tells you what changed and why. | punch framing |
+| 28.2-29.5 | You're 46. | normal framing |
+| 29.5-30.2 | Day one: | punch framing |
+| 30.2-31.5 | one portfolio, | normal framing |
+| 31.5-32.4 | $100. | punch framing |
+
+Beat overlays: Quinn stat card "44% say it's money" + Philadelphia Fed chip on "44% say it's money" through "two walls"; Greg 51% / 31% rings ("Started at 18 or younger" / "Started at 40 or later", "feel confident in their investing skills", Empower chip) on the two gap lines; Greg "You can start with the Claude portfolio": Claude recording 651d91e4 cropped to y 95-380 px (header only; no chart, no Allie summary figures); product beat: Holdings recording 4183579d from 1.10 s at 90% width with callouts "Why each stock is held", "AI updates the weights monthly". B openers: Quinn coded phone "11:40 PM" with tabs stacking; Greg "46" tag.
+
+### Flags
+- Quinn body clip 10aecd9f: Focal's transcript is garbled (e.g. "Fluent ends, through AI, doesn't fix it") while his other three clips transcribe cleanly. Its pause pattern matches the ElevenLabs cut points (19.62-19.89 s vs 19.76 s), so it may be a transcription failure rather than voice drift. Not verified by ear or by a second recogniser yet; caption split of this clip is by pause pattern only.
+- "Nearly" rule: Quinn closer A ("Four in ten say they don't get it") and Greg closer A ("One in four started after forty") are spoken without "nearly"; captions add it. The voice differs from the caption on those two lines.
+- Greg's "feel confident in their investing skills" contradicts scripts/substantiation.html, which records Empower's wording as "feel confident they will reach their financial goals". The Empower page could not be fetched from this session. Compliance must settle which is right before launch.
+- Holding logos (Microsoft, Google, Nvidia, Tesla etc.) appear on the real app screens, including the "How it works" chip in the Claude header.
