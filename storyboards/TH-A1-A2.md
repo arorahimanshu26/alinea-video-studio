@@ -124,3 +124,13 @@ Beat overlays: Quinn stat card "44% say it's money" + Philadelphia Fed chip on "
 - "Nearly" rule: Quinn closer A ("Four in ten say they don't get it") and Greg closer A ("One in four started after forty") are spoken without "nearly"; captions add it. The voice differs from the caption on those two lines.
 - Greg's "feel confident in their investing skills" contradicts scripts/substantiation.html, which records Empower's wording as "feel confident they will reach their financial goals". The Empower page could not be fetched from this session. Compliance must settle which is right before launch.
 - Holding logos (Microsoft, Google, Nvidia, Tesla etc.) appear on the real app screens, including the "How it works" chip in the Claude header.
+
+### Renders (Focal, library=false, uploaded 2026-12-17)
+| Deliverable | Full cut | 5 s opener |
+|---|---|---|
+| TH-A1-A (Quinn) | https://app.focal.inc/spaces/996cfae3-7ae2-4cbe-907e-f203092b2240/library?file=ea2e0ae3-ec6c-4689-af3c-683dd3f72fdb | https://app.focal.inc/spaces/996cfae3-7ae2-4cbe-907e-f203092b2240/library?file=bb31f1a2-0f27-451a-b031-db03f118747b |
+| TH-A1-B (Quinn) | https://app.focal.inc/spaces/996cfae3-7ae2-4cbe-907e-f203092b2240/library?file=d6b008ed-bf23-4fb9-a390-305b9609bbfd | https://app.focal.inc/spaces/996cfae3-7ae2-4cbe-907e-f203092b2240/library?file=b802402f-f431-416a-8ea4-352d382b9253 |
+| TH-A2-A (Greg) | https://app.focal.inc/spaces/996cfae3-7ae2-4cbe-907e-f203092b2240/library?file=fabc12bd-3895-404e-9445-794cc4205be1 | https://app.focal.inc/spaces/996cfae3-7ae2-4cbe-907e-f203092b2240/library?file=50e249ed-ed56-4b5c-9963-8bc7c7af47d3 |
+| TH-A2-B (Greg) | https://app.focal.inc/spaces/996cfae3-7ae2-4cbe-907e-f203092b2240/library?file=00e7c9d4-6549-4f6a-b787-aa3e9aa670c8 | https://app.focal.inc/spaces/996cfae3-7ae2-4cbe-907e-f203092b2240/library?file=ab93c968-60ee-465e-99f6-c7b3701d68c8 |
+
+Drafted to the guidelines; not reviewed by Compliance. Side-Kick not yet run.

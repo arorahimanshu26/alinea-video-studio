@@ -117,7 +117,8 @@ D = {
                     rings=("g_body", [1, 2]),
                     progress=[("g_openB", 4, "1/3"), ("g_body", 0, "2/3"), ("g_body", 3, "3/3")],
                     chips=[("g_openB", 4, SRC_EMPOWER)],
-                    product=[("g_body", 6), ("g_body", 7)], claude=("g_body", 5), opener_b=("tag46", "g_openB", [0, 1, 2])),
+                    product=[("g_body", 6), ("g_body", 7)], claude=("g_body", 5), opener_b=("tag46", "g_openB", [0, 1, 2]),
+                    end_cta="Day one: one portfolio, $100."),
 }
 
 
@@ -412,7 +413,7 @@ def build_page(name):
     # end card, from the CTA line to the end (at least 1 s; here >= 2.5 s)
     els.append(f'<div id="endcard" class="clip" data-start="{end_start:.3f}" data-duration="{dur-end_start:.3f}" data-track-index="9">'
                '<img id="end-mark" src="assets/mark-white.svg" alt="Alinea">'
-               '<div id="end-cta">Start with $100.</div>'
+               f'<div id="end-cta">{E(d.get("end_cta", "Start with $100."))}</div>'
                '<img id="end-badge" src="assets/app-store-badge.svg" alt="Download on the App Store">'
                f'<p id="end-legal">{E(END_CARD)}</p></div>')
     js.append(f'tl.fromTo("#endcard", {{opacity: 0}}, {{opacity: 1, duration: 0.25}}, {end_start:.3f});')
@@ -494,7 +495,7 @@ TEMPLATE = """<!doctype html>
       #endcard { position: absolute; inset: 0; z-index: 9; background: var(--purple); }
       #end-mark { position: absolute; top: 330px; left: 50%; width: 260px; margin-left: -130px; }
       #end-cta { position: absolute; top: 720px; left: 0; right: 0; text-align: center; color: #fff;
-                 font-family: "Instrument Sans"; font-weight: 700; font-size: 92px; }
+                 font-family: "Instrument Sans"; font-weight: 700; font-size: 80px; padding: 0 140px; line-height: 1.15; }
       #end-badge { position: absolute; top: 1000px; left: 50%; width: 420px; margin-left: -210px; }
       #end-legal { position: absolute; left: 70px; right: 70px; top: 1210px; color: #fff; text-align: center;
                    font-family: "Instrument Sans"; font-weight: 500; font-size: 22px; line-height: 1.4; }
