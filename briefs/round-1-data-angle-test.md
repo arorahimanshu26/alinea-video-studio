@@ -57,8 +57,8 @@ B-roll per opener: Confusion A, a person scrolling a phone at night; Confusion B
 Quinn and Greg are Alinea employees and have consented to AI-generated versions of their likeness and voice.
 
 1. **Source footage** from Focal. Greg: raw takes "IH681_Script 1/3/4 … Greg" (e.g. 832df016-7951-4505-9b4c-585175747f25, 4f14fca4-72f6-4d64-94e0-bc227e28b51f). Quinn: no raw takes found by search; use clean to-camera stretches of IH858-05 / IH812-03 / IH788-01 with no overlays, or ask the user for raw takes.
-2. **Voice:** ElevenLabs. Build each voice from a clean 1–3 minute sample of that person. Add pronunciation rules: Alinea = "uh-lin-eya", AI = "A I". Generate one audio file per script line, then join.
-3. **Video:** Runway lip-sync / talking video from a still or clip of the person plus the ElevenLabs audio (Higgsfield as the alternative). **Test 5 seconds first** and show it before full generation.
+2. **Voice:** ElevenLabs. Quinn uses his clone "Quinn VO"; Greg uses "Greg VO (AI)", an original designed voice (see styles/talking-head-ai.md). Add pronunciation rules: Alinea = "uh-lin-eya", AI = "A I". Generate one audio file per script line, then join.
+3. **Video:** a new-setup still of the person (Runway generate_image), lip-synced with Runway seedance-2.5 (still as reference image + ElevenLabs audio), 9:16. See styles/talking-head-ai.md. **Test 5 seconds first** and show it before full generation.
 4. **Edit pass** (HyperFrames), following the style card:
    - Word-level captions (Whisper timings), current word highlighted.
    - Opener A: stat as big on-screen type (IH788-01 yellow). Opener B: scene line as caption, stat card lands at 3–4s.
