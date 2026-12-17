@@ -1,0 +1,32 @@
+:root{
+  --font-sans:"Instrument Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --font-condensed:"Instrument Sans Condensed","Instrument Sans",sans-serif;
+  --font-semicondensed:"Instrument Sans SemiCondensed","Instrument Sans",sans-serif;
+
+  /* Scale used in the 1920×1080 deck (px) */
+  --fs-cover:310.47px;  --ls-cover:-8.46px;
+  --fs-divider:128px;   --ls-divider:-1.5px;
+  --fs-title:54px;      --ls-title:-1.5px;
+  --fs-cover-sub:48px;
+  --fs-stat:44px;
+  --fs-number:40px;
+  --fs-kpi:34px;
+  --fs-card-title:24px;
+  --fs-metric-name:22px;
+  --fs-subtitle:20px;
+  --fs-body-lg:20px;
+  --fs-callout:18px;
+  --fs-body:16px;
+  --fs-small:14px;
+  --fs-data:13px;
+  --fs-label:12px;      --ls-label:1px;
+  --fs-micro:11px;      --ls-micro:0.8px;
+  --fs-tiny:10px;
+  --fs-heat-head:9px;
+
+  --fw-regular:400; /* @kind font */
+  --fw-medium:500; /* @kind font */
+  --fw-semibold:600; /* @kind font */
+  --fw-bold:700; /* @kind font */
+  --lh-tight:100%;
+}

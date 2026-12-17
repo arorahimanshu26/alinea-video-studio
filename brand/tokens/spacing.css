@@ -1,0 +1,21 @@
+:root{
+  /* Slide frame */
+  --slide-w:1920px; --slide-h:1080px;
+  --slide-pad-x:64px; --slide-pad-y:40px;
+  --slide-content-top:179px; --slide-content-w:1792px; --slide-content-h:734px;
+  --slide-footer-top:988px;
+
+  /* Spacing steps observed in the file */
+  --space-2:2px; --space-3:3px; --space-6:6px; --space-8:8px; --space-10:10px;
+  --space-12:12px; --space-14:14px; --space-16:16px; --space-18:18px; --space-20:20px;
+  --space-22:22px; --space-24:24px; --space-26:26px; --space-28:28px; --space-32:32px;
+  --space-40:40px; --space-64:64px;
+
+  /* Radii */
+  --radius-swatch:2px; --radius-cell:3px; --radius-bar:4px; --radius-note:8px;
+  --radius-tile:12px; --radius-numbered:14px; --radius-card:16px; --radius-pill:999px;
+
+  /* Strokes (no drop shadows in the system) */
+  --stroke-card:inset 0 0 0 1px var(--ink-5);
+  --stroke-dot:inset 0 0 0 2px var(--ink-1);
+}

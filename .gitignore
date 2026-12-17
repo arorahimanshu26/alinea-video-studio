@@ -1,0 +1,13 @@
+media/
+work/
+renders/
+node_modules/
+reference/
+.claude/skills/*
+!.claude/skills/alinea-video-pipeline/
+.DS_Store
+*.mp4
+*.mov
+*.wav
+*.mp3
+__pycache__/
