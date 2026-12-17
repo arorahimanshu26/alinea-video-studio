@@ -63,3 +63,10 @@ Alinea is an iOS investing app run by Alinea Advisory Services LLC, an SEC-regis
 - `brand/` fonts, colours, logos
 - `setup/` install scripts and the first-run prompt
 - `work/`, `renders/`, `media/` git-ignored working folders
+
+## Running in a Claude Code cloud session (Linux)
+
+- `setup/install.sh` detects Linux: no Homebrew, no prompts, CPU-only Whisper, rembg instead of Apple Vision.
+- The container is temporary and `renders/` is not in git. Upload every finished render to Focal (library=false) and give the user the link before the session ends.
+- One session edits this repo at a time. `git pull` before starting.
+- Animated explainers (Motion films) are built in claude.ai, not here.
