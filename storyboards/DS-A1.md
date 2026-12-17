@@ -40,3 +40,9 @@ Text card: frosted glass (white 14 %, 24 px blur, 32 px radius), TikTok Sans 700
 Canvas: https://higgsfield.ai/canvas/0fafcd5f-0754-4fd1-9a47-f36f2494fdd0 (224 credits). Each clip was checked frame by frame: no readable screens, text or logos.
 Focal copies (library=false): s1 faab8339-3d85-411e-8aca-c64549e12466, s2 f8f9c272-1d7e-4a53-82bb-b46c35333310, s3 9418227c-0ce7-482e-bfb1-2fc2e2864c3f, s3b 99e5f1eb-3cd9-417c-b014-ffd5ea2d1002, s4 feff01bd-39e9-422c-94ff-fcaff00b4f3d.
 Cut-outs: `builds/DS-A1/make_matte.sh` (rembg u2net_human_seg, VP9 with alpha).
+
+## Renders (2026-12-17, 1080x1920, 30 fps, H.264, 30.0 s, silent; Focal library=false)
+- DS-A1-A: https://app.focal.inc/spaces/996cfae3-7ae2-4cbe-907e-f203092b2240/library?file=38b0ea52-97d1-43e2-8b76-d7b90299c97c (5 s opener: fc872b95-0aa0-4657-af3b-e12e9a036039)
+- DS-A1-B: https://app.focal.inc/spaces/996cfae3-7ae2-4cbe-907e-f203092b2240/library?file=2a6ec35c-3099-494a-9194-eb66345d7887 (5 s opener: 132bbf90-9eb8-4b94-82a8-c25f01b1fdc0)
+- Not re-rendered for the "Nearly 4 in 10" rule (user instruction): the big behind-the-person "4 in 10" (A 0-4 s, B 4-8 s) and A's closing line "4 in 10 say they don't get it." lack "Nearly". Fix in the next revision.
+- B at 6.5 s: her hand partly covers the "in" of "4 in 10" (still readable).
