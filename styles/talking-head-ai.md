@@ -8,6 +8,10 @@ Decisions from the first likeness tests for TH-A1 (Quinn) and TH-A2 (Greg).
 3. **Lip-sync:** Runway `generate_video`, model seedance-2.5, 720p, ratio 9:16, the still as `referenceImages[0]` (not `startFrame`; start frames can't be combined with audio) and the voice clip as `referenceAudio`. Prompt: locked-off camera, lips in sync with audio 1, hands relaxed.
 4. **Edit pass** in HyperFrames: replace the clip's generated audio with the original ElevenLabs file if the sync allows; upscale 720p to 1080 wide.
 
+## Expression (user note, Dec 17)
+- Presenters should not smile through the lines. Match the face to the content: stats and the problem beats are calm, serious and thoughtful; only the product beat and CTA can warm up slightly.
+- Stills: neutral, lips closed, no smile. Lip-sync prompts: "serious, thoughtful expression that matches the words; no smiling".
+
 ## What didn't work
 - Runway `generate_talking_video`: always crops to a 1088×704 landscape close-up; too tight, and hands blur on fast gestures.
 - Frames from IH858-05: Quinn's hands sit in front of his mouth in the calm frames.
