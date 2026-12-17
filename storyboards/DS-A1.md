@@ -22,7 +22,7 @@ Text card: frosted glass (white 14 %, 24 px blur, 32 px radius), TikTok Sans 700
 | Time | Exact words | On screen | Component | Source |
 |---|---|---|---|---|
 | 8–13 | "The #1 reason people / don't invest? 44% say / it's money. So that's / two walls: money, / and understanding." | s3: man at kitchen table at night, laptop (screen away). Glass stat card "44% / say it's money" from 9.2 s | Stat card + source chip "Source: Philadelphia Fed, 2025", progress 2/3 | Higgsfield s3 |
-| 13–19 | "Here's the part the / number leaves out: / more jargon doesn't fix it. / Knowing why does." | s3b: same man, side angle, nods as it makes sense | Glass card, progress 3/3 | Higgsfield s3b |
+| 13–19 | "Here's the part the / number leaves out: / more jargon doesn't fix it. / Knowing why does." | s3b: same man, side angle, chin on hand, thinking | Glass card, progress 3/3 | Higgsfield s3b |
 | 19–25 | "With Alinea, you pick / a portfolio. Each month, / AI updates it and tells / you what changed and why." | s4 (calm morning, coffee) under a real screen card: Portfolio Holdings recording, "Why each stock is held" → "Current Investing Thesis" | Real screen card (850 px, 40 px radius), 0.5× speed | Focal 4183579d, from 1.10 s, status bar cropped (stats strip excluded) |
 | 25–30 | A: "4 in 10 say they don't get it. / Start where every change / comes with a why. / Start with $100." (+ source chip) · B: "11:41 PM. One portfolio. / Every change explained. / Start with $100." | s4, then purple end card from 27.3 s under the text card | Glass card | Higgsfield s4 |
 | 27.3–30 | End-card text (AI B-roll variant, verbatim) | Purple ground, Alinea mark, App Store badge, disclosure 22 px | End card | disclosures/END-CARDS.md |
@@ -32,3 +32,11 @@ Text card: frosted glass (white 14 %, 24 px blur, 32 px radius), TikTok Sans 700
 - No music bed: Higgsfield audio generation is not exposed in this session and other paid tools were not approved. Videos are silent; add music before launch.
 - App Store badge: Apple's official artwork (via the MIT `store-badge` npm package). Alinea's in-house end cards also carry an Apple trademark line; END-CARDS.md does not. Ask Side-Kick.
 - The product-beat thesis text mentions "relative underperformance" of a holding. No figures, but flag for Compliance.
+- A opener: s1 frames her head in the centre, so a full cut-out hid "in" in "4 in 10". The matte is faded out above her hairline (y 560–625 px) so the stat sits in front of her hair and behind her face only. B is unchanged.
+- Big "4 in 10" behind the person, and A's closing line, drop "Nearly" (source figure 38.6%). The script is the reviewed copy, but flag for Compliance.
+- 22 s: the real holdings recording shows a holding's company logo clipped at the top edge next to "How it works". It is app content, not a third-party app logo, but flag for Compliance.
+
+## Generated footage (Higgsfield Seedance 2.5, 720p 9:16, upscaled to 1080x1920 30 fps, audio dropped)
+Canvas: https://higgsfield.ai/canvas/0fafcd5f-0754-4fd1-9a47-f36f2494fdd0 (224 credits). Each clip was checked frame by frame: no readable screens, text or logos.
+Focal copies (library=false): s1 faab8339-3d85-411e-8aca-c64549e12466, s2 f8f9c272-1d7e-4a53-82bb-b46c35333310, s3 9418227c-0ce7-482e-bfb1-2fc2e2864c3f, s3b 99e5f1eb-3cd9-417c-b014-ffd5ea2d1002, s4 feff01bd-39e9-422c-94ff-fcaff00b4f3d.
+Cut-outs: `builds/DS-A1/make_matte.sh` (rembg u2net_human_seg, VP9 with alpha).

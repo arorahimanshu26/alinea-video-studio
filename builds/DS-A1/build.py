@@ -130,14 +130,16 @@ def build(variant):
     js.append(f'tl.fromTo("#behind1", {{opacity: 0, y: {0.02*H:.0f}}}, {{opacity: 1, y: 0, duration: 0.4, ease: "power3.out"}}, {bst+0.1:.3f});')
     if os.path.exists(os.path.join(out, bmatte)):
         els.append(f'<video id="matte" class="clip" src="{bmatte}" muted playsinline data-start="{bst}" '
-                   f'data-duration="{bdu}" data-media-start="{bms}" data-track-index="2"></video>')
+                   f'data-duration="{bdu}" data-media-start="{bms}" data-track-index="2"'
+                   + (' style="-webkit-mask-image:linear-gradient(to bottom,transparent 560px,#000 625px);mask-image:linear-gradient(to bottom,transparent 560px,#000 625px)"' if variant == "A" else '')
+                   + '></video>')
         js.append(f'tl.fromTo("#matte", {{x: {0.08*W if variant=="B" else 0:.0f}}}, {{x: 0, duration: {WHIP if variant=="B" else 0.01}, ease: "power3.out"}}, {bst:.3f});')
         js.append(f'tl.fromTo("#matte", {{x: 0}}, {{x: -{0.08*W:.0f}, duration: {WHIP}, ease: "power2.in"}}, {bst+bdu-WHIP:.3f});')
     js.append(f'tl.fromTo("#behind", {{x: 0}}, {{x: -{0.08*W:.0f}, duration: {WHIP}, ease: "power2.in"}}, {bst+bdu-WHIP:.3f});')
 
     # ---- 44% glass stat card (shared, 8-13s) ----------------------------------------
     els.append('<div id="stat44" class="clip glass stat" data-start="8.0" data-duration="5.0" data-track-index="1">'
-               '<div class="stat-num">44%</div><div class="stat-label">say it's money</div>'
+               '<div class="stat-num">44%</div><div class="stat-label">say it\'s money</div>'
                f'<div class="chip">{E(SRC_PHILLY)}</div></div>')
     js.append('tl.fromTo("#stat44", {opacity: 0, y: 38}, {opacity: 1, y: 0, duration: 0.4, ease: "power3.out"}, 9.2);')
 
