@@ -56,3 +56,34 @@ What we are **not** taking: talking-head cut-outs and face masks (no presenter i
 
 ## Deliverables
 5 s opener test of A and B first (shared with Himanshu), then `renders/AN-A2-A.mp4`, `renders/AN-A2-B.mp4`, uploaded to Focal (library=false) and attached to Focal ticket 53b09d06-7891-43b1-a549-6d6fe878811a.
+
+## Build notes and flags (17 Dec, first cut)
+Built in `builds/AN-A2/build.py` (writes both HyperFrames projects; seams stamped from each `ledger.json`; `seam-gate.mjs verify` exits 0 on both, 5 seams each). No motion blur. 1080×1920, 30 fps, 30.0 s, silent.
+
+Where the cut departs from the storyboard above, and why:
+- **TikTok safe area.** Text and heroes sit on one column, x 120–780, so nothing important lands under TikTok's right-hand icons below y 840. The headline moved from y 300 to y 380. The source chip moved from y 230 to y 296, so the top tabs don't cover it while a stat is up.
+- **Captions are one line.** Each caption page is a single line at y 1180, so it ends above y 1248. The sentences are paged phrase by phrase.
+- **Still below the safe area:** the age line (y 1400) and the scrubber (y 1475), as the storyboard placed them. TikTok's caption overlay may cover them.
+- **A, 3.0 s.** This seam is a push zoom-through on both sides. The storyboard's "inverse zoom arrival" with a pull-back would reverse the zoom's direction at the cut. The marker drops onto the line at 3.4 s instead.
+- **The gap, 7.5–15 s.** The Empower card carries the 51% sentence. The caption chips carry "Only 31% who started at 40 or later do.", so each word appears once. The rings and the marker's 18→40 ride replace the camera track.
+- **Headline weight.** Headlines use Instrument Sans Bold (700). The repo has no 800 weight.
+- **Accent font.** Accent words use Instrument Sans Italic, which is a 400 weight.
+- **Fan side cards.** The side cards in the fan are stills from the real Holdings recording (Focal 4183579d at 1.1 s and 1.6 s).
+- **Reading time.** Some lines are up 0.8–1.4 s, a little under HyperFrames' reading floor. 30 s is tight for this much copy with no voiceover. Most affected: B's "Now what?" (about 0.5 s before the seam), the 51% card (3.1 s), and "You can start with".
+
+Flags for Himanshu and Compliance:
+- **Wording:** "feel confident in their investing skills" (per Himanshu) still differs from `scripts/substantiation.html`, which says "feel confident they will reach their financial goals".
+- **"Nearly":** "Nearly 1 in 4" is used everywhere, including A's end line (script: "1 in 4 started after 40.").
+- **Figure grid:** 23 of 100 figures are lit (Empower: 23%).
+- **Real screens:** holding logos and the "relative underperformance" thesis text are visible on the real Holdings recording. No returns figures appear.
+- **On-screen words not in the script:** the card label "Age you started investing", the ring labels and the toggle labels.
+- **App Store badge:** it uses the badge file already in the repo; it is shown with the Apple logo, so the Apple trademark line in the end card is needed.
+- **Not done:** no music. Disclosures and the end card are added in post. Side-Kick not run.
+
+## Renders (Focal, library=false; on ticket 53b09d06)
+| | Full cut (ticket: Assets) | 5 s opener (ticket: Inspo Footage) |
+|---|---|---|
+| AN-A2-A | https://app.focal.inc/spaces/996cfae3-7ae2-4cbe-907e-f203092b2240/library?file=80e8f130-4f56-420b-9aaf-52f8a5c39812 | https://app.focal.inc/spaces/996cfae3-7ae2-4cbe-907e-f203092b2240/library?file=9dafd6df-aba0-4d57-a1b9-bc1a60790ab2 |
+| AN-A2-B | https://app.focal.inc/spaces/996cfae3-7ae2-4cbe-907e-f203092b2240/library?file=f3a90651-92fc-4060-aca6-b935caeb1c91 | https://app.focal.inc/spaces/996cfae3-7ae2-4cbe-907e-f203092b2240/library?file=83f03cdc-278b-47fb-905e-dc6de6b9b552 |
+
+Drafted to the guidelines; not reviewed by Compliance.

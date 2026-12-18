@@ -1,0 +1,85 @@
+{
+  "fps": 30,
+  "seams": [
+    {
+      "id": "s1→s2 (into one lit figure)",
+      "cut": 3.0,
+      "technique": "zoom-through (push)",
+      "blur": 10,
+      "exit": {
+        "selector": "#el-s1",
+        "axis": "z",
+        "dir": 1
+      },
+      "entry": {
+        "selector": "#el-s2",
+        "axis": "z",
+        "dir": 1,
+        "scanRoot": "#el-s2"
+      }
+    },
+    {
+      "id": "s2→s3",
+      "cut": 7.5,
+      "technique": "cut-the-curve LEFT",
+      "exit": {
+        "selector": "#el-s2",
+        "axis": "x",
+        "dir": -1
+      },
+      "entry": {
+        "selector": "#el-s3",
+        "axis": "x",
+        "dir": -1
+      }
+    },
+    {
+      "id": "s3→s4 (into the 31 ring)",
+      "cut": 15.0,
+      "technique": "zoom-through (push)",
+      "blur": 10,
+      "exit": {
+        "selector": "#el-s3",
+        "axis": "z",
+        "dir": 1
+      },
+      "entry": {
+        "selector": "#el-s4",
+        "axis": "z",
+        "dir": 1,
+        "scanRoot": "#el-s4"
+      }
+    },
+    {
+      "id": "s4→s5 (Claude card docks into the phone)",
+      "cut": 20.0,
+      "type": "morph",
+      "technique": "carrier: card docks into phone header",
+      "exit": {
+        "selector": "#el-s4"
+      },
+      "entry": {
+        "selector": "#el-s5"
+      },
+      "carrier": {
+        "out": "#fan-c",
+        "in": "#ph-head"
+      }
+    },
+    {
+      "id": "s5→s6",
+      "cut": 26.0,
+      "technique": "cut-the-curve LEFT",
+      "exit": {
+        "selector": "#el-s5",
+        "axis": "x",
+        "dir": -1
+      },
+      "entry": {
+        "selector": "#el-s6",
+        "axis": "x",
+        "dir": -1
+      }
+    }
+  ]
+}
